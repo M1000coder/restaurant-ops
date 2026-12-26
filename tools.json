@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Covers per service",
+  "unit": "covers",
+  "fields": [
+   {
+    "label": "Tables",
+    "default": 18.0
+   },
+   {
+    "label": "Seats per table",
+    "default": 3.2
+   },
+   {
+    "label": "Turns",
+    "default": 1.6
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Average ticket",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 4200.0
+   },
+   {
+    "label": "Covers",
+    "default": 118.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Food cost share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Food cost (\u20ac)",
+    "default": 1150.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 4200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Labour cost share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Labour (\u20ac)",
+    "default": 1380.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 4200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Prime cost",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Food+labour (\u20ac)",
+    "default": 2530.0
+   },
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 4200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Table turn time",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Service minutes",
+    "default": 240.0
+   },
+   {
+    "label": "Turns",
+    "default": 1.6
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Menu price for margin",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Ingredient cost (\u20ac)",
+    "default": 6.4
+   },
+   {
+    "label": "Target food cost (%)",
+    "default": 30.0
+   }
+  ],
+  "expr": "a/(b/100)"
+ },
+ {
+  "name": "Waste cost weekly",
+  "unit": "\u20ac/week",
+  "fields": [
+   {
+    "label": "Food purchases (\u20ac)",
+    "default": 6900.0
+   },
+   {
+    "label": "Waste (%)",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Break-even covers",
+  "unit": "covers/day",
+  "fields": [
+   {
+    "label": "Fixed costs day (\u20ac)",
+    "default": 1450.0
+   },
+   {
+    "label": "Margin per cover (\u20ac)",
+    "default": 17.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Delivery commission cost",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Delivery sales (\u20ac)",
+    "default": 8200.0
+   },
+   {
+    "label": "Commission (%)",
+    "default": 28.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Drink attach rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Drinks sold",
+    "default": 86.0
+   },
+   {
+    "label": "Covers",
+    "default": 118.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Seat occupancy",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Covers",
+    "default": 118.0
+   },
+   {
+    "label": "Seats x turns",
+    "default": 92.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
